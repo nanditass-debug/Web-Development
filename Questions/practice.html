@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Set of HTML</title>
+</head>
+<body>
+    <h1>Practice Set Of HTML</h1>
+    <section>
+        <h2>Q1. Create an HTML page with video embedded inside it</h2>
+        <video width="300" height="500" controls poster="../html/assets/Snapchat-1595967234~3.jpg">
+            <source src="../html/assets/Harley's-in-hawaii.mp4" type="video/mp4">
+        </video>
+    </section>
+    <section>
+        <h2>Q2. Replace the video in question no 1 with a YouTube video.</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/KaUESRM2nt4?si=xf6i9GwFStYD73WD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    <section>
+        <h2>Q3. Create an HTML form for a travel website to book a vacation.</h2>
+        <form action="post">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div>
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" placeholder="Enter your age" required>
+            </div>
+            <div>
+                <label for="gender">Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <div>
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" name="checkin" placeholder="Check-in Date" required>
+            </div>
+            <div>
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout" name="checkout" placeholder="Check-out Date" required>
+            </div>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+    <section>
+        <h2>Q4. Create a table displaying score of cricket Players in a match using HTML.</h2>
+        <table border="1" cellpading="10" cellspacing="0">
+            <tr>
+                <th>Player Name</th>
+                <th>Runs Scored</th>
+                <th>Balls Faced</th>
+                <th>Fours</th>
+                <th>Sixes</th>
+            </tr>
+            <tr>
+                <td>MS Dhoni</td>
+                <td>75</td>
+                <td>50</td>
+                <td>8</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>Rohit Sharma</td>
+                <td>60</td>
+                <td>45</td>
+                <td>5</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Virat Kohli</td>
+                <td>45</td>
+                <td>30</td>
+                <td>4</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <th colspan="5">Total Score: 180</th>
+            </tr>
+        </table>
+    </section>
+
+</body>
+</html>

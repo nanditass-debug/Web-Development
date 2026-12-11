@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Ways To Add CSS into HTML</title>
+
+    <!-- Internal CSS -->
+    <style>
+        div {
+            color: cornflowerblue;
+            background-color: cornsilk;
+        }
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Three Ways To Add CSS into HTML</h1>
+
+    <h2>1. Inline CSS</h2>
+
+    <pre style="color:black; background-color:lavender;">
+<code>&lt;p style="color:red;"&gt;This is inline CSS.&lt;/p&gt;</code>
+    </pre>
+
+    <h2>2. Internal CSS</h2>
+
+    <div>
+        <pre><code>&lt;style&gt;
+    div {
+        color: cornflowerblue;
+        background-color: cornsilk;
+    }
+&lt;/style&gt;</code></pre>
+
+        This is an internal CSS example.
+    </div>
+
+    <h2>3. External CSS</h2>
+
+    <pre class="External-css"><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+
+</body>
+</html>

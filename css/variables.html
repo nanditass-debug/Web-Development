@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables in CSS</title>
+    <style>
+        /* Global Variable */
+        :root{
+            --color:rgb(102, 102, 243);
+            --selector:lightblue;
+            --colorsec:black;
+            --defpop:0.5;
+            --defpad:20px;
+        }
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .nav{
+            background-color: var(--color);
+        }
+        ul{
+            display:flex;
+        }
+        ul li {
+            opacity: var(--defpop);
+            list-style-type:none;
+            padding: var(--defpad);
+            --color:black;
+            border: 2px solid var(--colorsec)
+        }
+        /* Local Variable */
+        ul li:first-child{
+            --color:green; 
+            background-color: var(--color);
+        }
+        ul li:nth-child(2){
+            --color:hotpink;
+            background-color: var(--color);
+        }
+        .container{
+            background-color: var(--selector);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro sapiente unde quo aspernatur mollitia facere, animi accusantium iusto temporibus! Dolor quia, repudiandae veniam neque rerum nemo impedit inventore labore, fuga dolorem placeat accusamus repellat ut expedita distinctio! Veritatis maiores molestias velit hic dignissimos similique ullam?
+    </div>
+</body>
+</html>

@@ -10,9 +10,9 @@
     .container {
         border: 2px solid black;
         display: grid;
-        grid-template-areas: "nav nav nav" 
-                             "side article article"
-                             "footer footer footer";
+        grid-template-areas: "nav nav nav"
+            "side article article"
+            "footer footer footer";
     }
 
     .item {
@@ -20,24 +20,28 @@
         height: 55px;
     }
 
-    .item-1{
+    .item-1 {
         grid-area: nav;
         background-color: deeppink;
     }
 
-    .item-2{
+    .item-2 {
         grid-area: side;
         background-color: cornflowerblue;
     }
 
-    .item-3{
+    .item-3 {
         grid-area: article;
         background-color: hotpink;
     }
 
-    .item-4{
+    .item-4 {
         grid-area: footer;
         background-color: lawngreen;
+    }
+
+    .item-5 {
+        grid-area: nav;
     }
 </style>
 

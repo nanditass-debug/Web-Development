@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 6</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1400px;
+            margin: 20px auto;
+            border: 1px solid grey;
+            border-radius: 15px;
+            padding: 15px;
+            background-color: lightgray;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            
+        }
+
+        .logo h2 {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+            border-radius: 50%;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        button {
+            background-color: #ffd43b;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar">
+
+            <div class="logo">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsb1GadlOAmKZvHlr8yOA1Rt9ukrjTgv9ymQxiT5LeDw&s=10">
+                <h2>UltraEdit</h1>
+            </div>
+
+            <div class="nav-links">
+                <a href="#">Products</a>
+                <a href="#">Buy</a>
+                <a href="#">Renew</a>
+                <a href="#">Support</a>
+                <a href="#">Learn</a>
+                <a href="#">Company</a>
+            </div>
+
+            <div class="nav-actions">
+                <button>Download</button>
+                <span>🌐 English</span>
+                <span>🔍</span>
+            </div>
+
+        </nav>
+    </div>
+</body>
+
+</html>
